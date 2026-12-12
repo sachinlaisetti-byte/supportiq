@@ -1,0 +1,86 @@
+{
+  "billing": [
+    {
+      "keywords": "charged twice duplicate charge double billing overcharged",
+      "template": "Hi {name}, I sincerely apologize for the duplicate charge on your account. I have flagged this for immediate billing review and will process your refund within 3-5 business days."
+    },
+    {
+      "keywords": "invoice receipt pdf tax billing statement download",
+      "template": "Hi {name}, thank you for reaching out about your invoice. I have regenerated your billing statement and you can now download the PDF directly from your Billing Settings."
+    },
+    {
+      "keywords": "refund cancel subscription money back renewal",
+      "template": "Hi {name}, I understand you would like a refund or subscription cancellation. I have initiated the request with our billing team and will confirm once the credit is issued."
+    }
+  ],
+  "technical": [
+    {
+      "keywords": "error 500 crash server down outage api timeout",
+      "template": "Hi {name}, thank you for reporting this technical error. Our engineering team is investigating the server issue right now, and we will update you as soon as service is restored."
+    },
+    {
+      "keywords": "bug ui button broken page not loading blank screen",
+      "template": "Hi {name}, sorry you are running into this bug. Could you please share your browser version and a screenshot if possible? Meanwhile, try clearing your cache as our team works on a fix."
+    },
+    {
+      "keywords": "slow performance latency lag database sync",
+      "template": "Hi {name}, we appreciate you flagging the performance slowdown. We are checking our system metrics and optimizing the connection to get things running smoothly for you."
+    }
+  ],
+  "account": [
+    {
+      "keywords": "password reset forgot locked out login cant access",
+      "template": "Hi {name}, I can help you regain access to your account right away. I have sent a fresh password reset link to your registered email address."
+    },
+    {
+      "keywords": "2fa two factor authentication code otp verification",
+      "template": "Hi {name}, sorry to hear you are having trouble with two-factor authentication. Please verify your backup email so we can safely reset your 2FA settings."
+    },
+    {
+      "keywords": "change email update profile delete account permissions role",
+      "template": "Hi {name}, I would be happy to help update your account details and permissions. Please confirm the exact changes you need and I will apply them for you."
+    }
+  ],
+  "shipping": [
+    {
+      "keywords": "tracking number package delayed late delivery where is my order",
+      "template": "Hi {name}, I apologize for the delay with your shipment. I am checking with the carrier for the latest tracking update and will share the exact delivery status shortly."
+    },
+    {
+      "keywords": "damaged broken item arrived wrong product missing",
+      "template": "Hi {name}, I am very sorry your order arrived damaged or incomplete. We will send out a replacement right away at no extra cost."
+    },
+    {
+      "keywords": "change shipping address reroute order delivery",
+      "template": "Hi {name}, I have received your request to update the delivery address. I am checking if the package has left our warehouse so we can reroute it in time."
+    }
+  ],
+  "feedback": [
+    {
+      "keywords": "feature request suggestion improve idea dark mode",
+      "template": "Hi {name}, thank you so much for sharing this thoughtful suggestion! I have logged your feature request with our product team for future roadmap planning."
+    },
+    {
+      "keywords": "great service love product awesome thank you happy",
+      "template": "Hi {name}, thank you for the kind words! We are thrilled to hear you are having a great experience, and I will share your feedback with the team."
+    },
+    {
+      "keywords": "ui ux design confusing difficult feedback",
+      "template": "Hi {name}, we truly value your honest feedback about the user experience. Our design team reviews every comment to make the platform easier to use."
+    }
+  ],
+  "other": [
+    {
+      "keywords": "general question inquiry partnership pricing",
+      "template": "Hi {name}, thank you for reaching out to SupportIQ. I have received your inquiry and will connect you with the right specialist to assist you."
+    },
+    {
+      "keywords": "documentation help guide how to",
+      "template": "Hi {name}, thanks for contacting us. I am gathering the relevant documentation and will follow up with step-by-step instructions shortly."
+    },
+    {
+      "keywords": "other miscellaneous request",
+      "template": "Hi {name}, thank you for your message. A support agent is reviewing your request and will get back to you with an update soon."
+    }
+  ]
+}

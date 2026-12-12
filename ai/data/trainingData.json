@@ -1,0 +1,938 @@
+[
+  {
+    "text": "I was charged twice on my credit card for the same monthly subscription",
+    "category": "billing"
+  },
+  {
+    "text": "Please send me the PDF invoice for last month payment",
+    "category": "billing"
+  },
+  {
+    "text": "My card was declined even though I have sufficient balance",
+    "category": "billing"
+  },
+  {
+    "text": "I cancelled my pro plan last week but you still billed me today",
+    "category": "billing"
+  },
+  {
+    "text": "Need a refund for the accidental annual renewal charge",
+    "category": "billing"
+  },
+  {
+    "text": "How do I update my billing address and GST tax number on receipts",
+    "category": "billing"
+  },
+  {
+    "text": "Duplicate charge of 49 dollars appeared on my bank statement",
+    "category": "billing"
+  },
+  {
+    "text": "Can I switch from monthly billing to yearly plan with a discount",
+    "category": "billing"
+  },
+  {
+    "text": "Payment failed notification keeps popping up on my dashboard",
+    "category": "billing"
+  },
+  {
+    "text": "Where can I download all my past payment receipts for accounting",
+    "category": "billing"
+  },
+  {
+    "text": "I was overcharged by 20 dollars on my latest enterprise invoice",
+    "category": "billing"
+  },
+  {
+    "text": "Please pause my subscription billing for two months",
+    "category": "billing"
+  },
+  {
+    "text": "My promo code did not apply at checkout and I paid full price",
+    "category": "billing"
+  },
+  {
+    "text": "Need a credit note for the cancelled seats on our team plan",
+    "category": "billing"
+  },
+  {
+    "text": "Why is there an unknown charge from SupportIQ on my Visa card",
+    "category": "billing"
+  },
+  {
+    "text": "How do I add a second credit card as backup payment method",
+    "category": "billing"
+  },
+  {
+    "text": "I requested a refund five days ago and have not received the money",
+    "category": "billing"
+  },
+  {
+    "text": "Our finance department needs a W9 form and updated billing invoice",
+    "category": "billing"
+  },
+  {
+    "text": "Subscription auto-renewed without any prior email reminder",
+    "category": "billing"
+  },
+  {
+    "text": "Can we pay our annual enterprise invoice via wire transfer instead of card",
+    "category": "billing"
+  },
+  {
+    "text": "The checkout page froze and charged my debit card twice",
+    "category": "billing"
+  },
+  {
+    "text": "I downgraded to the free tier but my invoice still shows pro pricing",
+    "category": "billing"
+  },
+  {
+    "text": "Please remove my old credit card from the billing portal",
+    "category": "billing"
+  },
+  {
+    "text": "Tax amount on my invoice is calculated with the wrong state rate",
+    "category": "billing"
+  },
+  {
+    "text": "I need an itemized receipt showing the breakdown of user licenses",
+    "category": "billing"
+  },
+  {
+    "text": "The application crashes with a 500 internal server error when I export CSV",
+    "category": "technical"
+  },
+  {
+    "text": "Dashboard is completely down and showing a blank white screen",
+    "category": "technical"
+  },
+  {
+    "text": "API requests are timing out after 30 seconds since this morning",
+    "category": "technical"
+  },
+  {
+    "text": "The submit button on the ticket form does not respond when clicked",
+    "category": "technical"
+  },
+  {
+    "text": "Page loading is extremely slow and takes over a minute to render",
+    "category": "technical"
+  },
+  {
+    "text": "Getting a 404 error when trying to open the analytics reports tab",
+    "category": "technical"
+  },
+  {
+    "text": "Mobile app keeps freezing whenever I upload a PDF attachment",
+    "category": "technical"
+  },
+  {
+    "text": "Webhook notifications are not firing when new tickets are created",
+    "category": "technical"
+  },
+  {
+    "text": "Database sync failed and my recent changes disappeared",
+    "category": "technical"
+  },
+  {
+    "text": "JavaScript console shows TypeError cannot read property of undefined",
+    "category": "technical"
+  },
+  {
+    "text": "Search bar returns no results even for exact ticket titles",
+    "category": "technical"
+  },
+  {
+    "text": "SSL certificate warning appears when visiting our custom domain",
+    "category": "technical"
+  },
+  {
+    "text": "Email notifications are delayed by several hours due to server lag",
+    "category": "technical"
+  },
+  {
+    "text": "Cannot upload PNG images because the uploader throws network error",
+    "category": "technical"
+  },
+  {
+    "text": "The charts on the summary page are overlapping and unreadable on Safari",
+    "category": "technical"
+  },
+  {
+    "text": "Production outage affecting all our agents right now",
+    "category": "technical"
+  },
+  {
+    "text": "REST API returns 502 bad gateway intermittently",
+    "category": "technical"
+  },
+  {
+    "text": "Dark mode toggle resets back to light mode after refreshing the browser",
+    "category": "technical"
+  },
+  {
+    "text": "Memory usage spikes and browser tab crashes after 10 minutes",
+    "category": "technical"
+  },
+  {
+    "text": "CSV export file is corrupted and missing half the rows",
+    "category": "technical"
+  },
+  {
+    "text": "Two-way integration with Slack stopped syncing messages",
+    "category": "technical"
+  },
+  {
+    "text": "Filters on the ticket list reset every time I navigate back",
+    "category": "technical"
+  },
+  {
+    "text": "Audio alert for incoming urgent tickets is not playing",
+    "category": "technical"
+  },
+  {
+    "text": "Server connection lost error while saving a long reply",
+    "category": "technical"
+  },
+  {
+    "text": "Keyboard shortcuts stopped working after the latest update",
+    "category": "technical"
+  },
+  {
+    "text": "I forgot my password and the reset email never arrived in my inbox",
+    "category": "account"
+  },
+  {
+    "text": "My account is locked after too many failed login attempts",
+    "category": "account"
+  },
+  {
+    "text": "How do I enable two factor authentication on my profile",
+    "category": "account"
+  },
+  {
+    "text": "I lost my phone and cannot get the 2FA OTP code to sign in",
+    "category": "account"
+  },
+  {
+    "text": "Please change my registered email address to my new work email",
+    "category": "account"
+  },
+  {
+    "text": "I cannot access my account and keep getting invalid credentials",
+    "category": "account"
+  },
+  {
+    "text": "How do I delete my user account and all personal data permanently",
+    "category": "account"
+  },
+  {
+    "text": "Need to upgrade my teammate from customer role to agent role",
+    "category": "account"
+  },
+  {
+    "text": "Single sign on SSO with Google is redirecting me to an error page",
+    "category": "account"
+  },
+  {
+    "text": "My profile picture and display name are not updating",
+    "category": "account"
+  },
+  {
+    "text": "Someone else might have accessed my account, please reset my session",
+    "category": "account"
+  },
+  {
+    "text": "Verification link expired before I could activate my new account",
+    "category": "account"
+  },
+  {
+    "text": "How do I invite five new team members to our workspace",
+    "category": "account"
+  },
+  {
+    "text": "My account was deactivated by mistake, please reactivate it",
+    "category": "account"
+  },
+  {
+    "text": "Cannot change my password because it says current password is wrong",
+    "category": "account"
+  },
+  {
+    "text": "Where do I manage API keys and personal access tokens",
+    "category": "account"
+  },
+  {
+    "text": "I accidentally created two accounts and want to merge them",
+    "category": "account"
+  },
+  {
+    "text": "Blocked from signing in from my new office IP address",
+    "category": "account"
+  },
+  {
+    "text": "Need to transfer account ownership to another administrator",
+    "category": "account"
+  },
+  {
+    "text": "Session keeps logging me out every five minutes",
+    "category": "account"
+  },
+  {
+    "text": "How do I update my notification preferences for email alerts",
+    "category": "account"
+  },
+  {
+    "text": "My username is misspelled and I need it corrected",
+    "category": "account"
+  },
+  {
+    "text": "Unable to accept the team invitation link sent by my manager",
+    "category": "account"
+  },
+  {
+    "text": "Please disable 2FA temporarily so I can log in",
+    "category": "account"
+  },
+  {
+    "text": "Account permissions do not allow me to view my own tickets",
+    "category": "account"
+  },
+  {
+    "text": "My package has been stuck in transit for seven days without updates",
+    "category": "shipping"
+  },
+  {
+    "text": "Where is my order? The tracking number says label created only",
+    "category": "shipping"
+  },
+  {
+    "text": "The item arrived damaged with a cracked screen inside the box",
+    "category": "shipping"
+  },
+  {
+    "text": "I received the wrong product size in my delivery today",
+    "category": "shipping"
+  },
+  {
+    "text": "One item is missing from my shipped parcel",
+    "category": "shipping"
+  },
+  {
+    "text": "Need to change my shipping address before the courier delivers",
+    "category": "shipping"
+  },
+  {
+    "text": "Express delivery was promised in 2 days but it is already day 5",
+    "category": "shipping"
+  },
+  {
+    "text": "Courier marked my package as delivered but nothing is at my door",
+    "category": "shipping"
+  },
+  {
+    "text": "Can I upgrade my standard shipping to overnight courier",
+    "category": "shipping"
+  },
+  {
+    "text": "Tracking link is broken and does not show carrier details",
+    "category": "shipping"
+  },
+  {
+    "text": "Customs clearance is holding my international shipment",
+    "category": "shipping"
+  },
+  {
+    "text": "Box was soaked in rain and the contents are ruined",
+    "category": "shipping"
+  },
+  {
+    "text": "When will my pre-order hardware kit be dispatched from the warehouse",
+    "category": "shipping"
+  },
+  {
+    "text": "Please provide a return shipping label for the defective unit",
+    "category": "shipping"
+  },
+  {
+    "text": "Delivery driver left the parcel at the wrong apartment building",
+    "category": "shipping"
+  },
+  {
+    "text": "My order was split into two shipments and I only got the first one",
+    "category": "shipping"
+  },
+  {
+    "text": "Do you ship to PO Box addresses or only street addresses",
+    "category": "shipping"
+  },
+  {
+    "text": "Package was returned to sender because nobody was home",
+    "category": "shipping"
+  },
+  {
+    "text": "I need signature confirmation removed from my delivery",
+    "category": "shipping"
+  },
+  {
+    "text": "Estimated delivery date keeps getting pushed back every morning",
+    "category": "shipping"
+  },
+  {
+    "text": "The fragile sticker was ignored and the glass jar shattered",
+    "category": "shipping"
+  },
+  {
+    "text": "How much does international shipping to Canada cost",
+    "category": "shipping"
+  },
+  {
+    "text": "Tracking shows delivered to another city entirely",
+    "category": "shipping"
+  },
+  {
+    "text": "Can I pick up my order directly from the local carrier hub",
+    "category": "shipping"
+  },
+  {
+    "text": "My replacement shipment has not been sent out yet",
+    "category": "shipping"
+  },
+  {
+    "text": "Love the new dashboard design, it is super clean and fast",
+    "category": "feedback"
+  },
+  {
+    "text": "Feature request: please add keyboard shortcuts for ticket triage",
+    "category": "feedback"
+  },
+  {
+    "text": "Your support team was amazing and resolved my issue in 10 minutes",
+    "category": "feedback"
+  },
+  {
+    "text": "It would be great if you could add dark mode to the mobile app",
+    "category": "feedback"
+  },
+  {
+    "text": "Really impressed with how accurate the automatic ticket tagging is",
+    "category": "feedback"
+  },
+  {
+    "text": "Suggestion: allow exporting reports in Excel format in addition to CSV",
+    "category": "feedback"
+  },
+  {
+    "text": "The new onboarding tutorial made setup very easy for our team",
+    "category": "feedback"
+  },
+  {
+    "text": "Thank you for the quick help yesterday, best customer service ever",
+    "category": "feedback"
+  },
+  {
+    "text": "Could you add a bulk assign button on the agent ticket queue",
+    "category": "feedback"
+  },
+  {
+    "text": "The UI feels a bit cluttered on smaller laptop screens, just a thought",
+    "category": "feedback"
+  },
+  {
+    "text": "Awesome product! We switched from our old helpdesk and never looked back",
+    "category": "feedback"
+  },
+  {
+    "text": "Please consider adding WhatsApp integration in a future release",
+    "category": "feedback"
+  },
+  {
+    "text": "I appreciate how reliable the uptime has been all year",
+    "category": "feedback"
+  },
+  {
+    "text": "Would love to see custom SLA timers for enterprise customers",
+    "category": "feedback"
+  },
+  {
+    "text": "Great experience overall, very satisfied with the pro plan",
+    "category": "feedback"
+  },
+  {
+    "text": "Idea: let customers rate the support reply with thumbs up or down",
+    "category": "feedback"
+  },
+  {
+    "text": "The search filters are much better after the recent update",
+    "category": "feedback"
+  },
+  {
+    "text": "Thanks to Sarah for her patience and helpfulness on my call",
+    "category": "feedback"
+  },
+  {
+    "text": "Wish the font size in the reply box was slightly larger",
+    "category": "feedback"
+  },
+  {
+    "text": "Fantastic work on the offline AI engine, it saves us so much time",
+    "category": "feedback"
+  },
+  {
+    "text": "Can you add multi-language support for Spanish and French",
+    "category": "feedback"
+  },
+  {
+    "text": "Very happy with the speed of the new reporting endpoints",
+    "category": "feedback"
+  },
+  {
+    "text": "Feedback on the settings page: grouping options by category would help",
+    "category": "feedback"
+  },
+  {
+    "text": "You guys rock, keep up the wonderful work",
+    "category": "feedback"
+  },
+  {
+    "text": "Suggesting an option to schedule weekly summary emails",
+    "category": "feedback"
+  },
+  {
+    "text": "What are your business hours for live phone support",
+    "category": "other"
+  },
+  {
+    "text": "Do you offer a non-profit or educational discount for universities",
+    "category": "other"
+  },
+  {
+    "text": "Where can I read your GDPR compliance and privacy policy",
+    "category": "other"
+  },
+  {
+    "text": "Interested in a partnership or affiliate program with SupportIQ",
+    "category": "other"
+  },
+  {
+    "text": "Can someone from sales contact me about a 500-seat enterprise demo",
+    "category": "other"
+  },
+  {
+    "text": "Is there a user manual or PDF guide I can share with my staff",
+    "category": "other"
+  },
+  {
+    "text": "Just testing if the support email address is working properly",
+    "category": "other"
+  },
+  {
+    "text": "Who should I contact for press and media inquiries",
+    "category": "other"
+  },
+  {
+    "text": "Do you have an office location in London or New York",
+    "category": "other"
+  },
+  {
+    "text": "Looking for information about your SOC2 security certification",
+    "category": "other"
+  },
+  {
+    "text": "Can we schedule a quarterly business review call next week",
+    "category": "other"
+  },
+  {
+    "text": "Are you hiring backend engineers for remote positions",
+    "category": "other"
+  },
+  {
+    "text": "Please remove my email from your marketing newsletter list",
+    "category": "other"
+  },
+  {
+    "text": "What is the difference between the pro and enterprise plans",
+    "category": "other"
+  },
+  {
+    "text": "How long do you retain closed ticket data in your archive",
+    "category": "other"
+  },
+  {
+    "text": "Do you provide on-premise hosting for government agencies",
+    "category": "other"
+  },
+  {
+    "text": "Can I get a copy of your terms of service agreement",
+    "category": "other"
+  },
+  {
+    "text": "Looking for a reseller in the Asia Pacific region",
+    "category": "other"
+  },
+  {
+    "text": "Where is your primary data center hosted",
+    "category": "other"
+  },
+  {
+    "text": "General question about how SupportIQ handles data backups",
+    "category": "other"
+  },
+  {
+    "text": "Do you offer training webinars for new support managers",
+    "category": "other"
+  },
+  {
+    "text": "How can I become a beta tester for upcoming features",
+    "category": "other"
+  },
+  {
+    "text": "Need a vendor security questionnaire filled out by your team",
+    "category": "other"
+  },
+  {
+    "text": "What languages does your customer support team speak",
+    "category": "other"
+  },
+  {
+    "text": "Just wanted to ask a quick general question about your company",
+    "category": "other"
+  },
+  {
+    "text": "billing invoice charge credit card refund payment",
+    "category": "billing"
+  },
+  {
+    "text": "double charged on my credit card statement need refund",
+    "category": "billing"
+  },
+  {
+    "text": "cannot download monthly billing invoice pdf receipt",
+    "category": "billing"
+  },
+  {
+    "text": "subscription renewal charge failed update credit card",
+    "category": "billing"
+  },
+  {
+    "text": "overcharged on pro plan invoice please issue credit",
+    "category": "billing"
+  },
+  {
+    "text": "billing portal shows unpaid invoice after card payment",
+    "category": "billing"
+  },
+  {
+    "text": "refund for cancelled annual subscription payment",
+    "category": "billing"
+  },
+  {
+    "text": "vat tax id missing on our company billing receipt",
+    "category": "billing"
+  },
+  {
+    "text": "promo discount code failed on checkout billing page",
+    "category": "billing"
+  },
+  {
+    "text": "wire transfer payment for enterprise annual invoice",
+    "category": "billing"
+  },
+  {
+    "text": "server error 500 crash outage api timeout",
+    "category": "technical"
+  },
+  {
+    "text": "dashboard blank screen error 500 server down",
+    "category": "technical"
+  },
+  {
+    "text": "api endpoint returning 502 bad gateway timeout error",
+    "category": "technical"
+  },
+  {
+    "text": "page freezes and crashes when uploading attachment",
+    "category": "technical"
+  },
+  {
+    "text": "javascript bug console error button not working",
+    "category": "technical"
+  },
+  {
+    "text": "slow database query causing server timeout error",
+    "category": "technical"
+  },
+  {
+    "text": "webhook integration failing with 500 server error",
+    "category": "technical"
+  },
+  {
+    "text": "csv export crash corrupted file technical bug",
+    "category": "technical"
+  },
+  {
+    "text": "ssl certificate error on custom domain",
+    "category": "technical"
+  },
+  {
+    "text": "application outage server down cannot load tickets",
+    "category": "technical"
+  },
+  {
+    "text": "password reset login locked out 2fa otp account",
+    "category": "account"
+  },
+  {
+    "text": "forgot password cannot login account locked out",
+    "category": "account"
+  },
+  {
+    "text": "two factor authentication 2fa otp code not working",
+    "category": "account"
+  },
+  {
+    "text": "change account email address and update user profile",
+    "category": "account"
+  },
+  {
+    "text": "sso single sign on login error account access",
+    "category": "account"
+  },
+  {
+    "text": "reactivate deactivated user account permissions role",
+    "category": "account"
+  },
+  {
+    "text": "transfer admin account ownership and invite team",
+    "category": "account"
+  },
+  {
+    "text": "session keeps logging out unable to access account",
+    "category": "account"
+  },
+  {
+    "text": "delete user account and personal profile data",
+    "category": "account"
+  },
+  {
+    "text": "invalid credentials error when logging into account",
+    "category": "account"
+  },
+  {
+    "text": "package tracking delivery delayed damaged shipping",
+    "category": "shipping"
+  },
+  {
+    "text": "where is my package tracking number shows delayed",
+    "category": "shipping"
+  },
+  {
+    "text": "order arrived damaged broken item need replacement",
+    "category": "shipping"
+  },
+  {
+    "text": "courier marked delivered but package is missing",
+    "category": "shipping"
+  },
+  {
+    "text": "change shipping delivery address before courier dispatch",
+    "category": "shipping"
+  },
+  {
+    "text": "express shipping delayed stuck in customs transit",
+    "category": "shipping"
+  },
+  {
+    "text": "wrong item shipped in my parcel return label",
+    "category": "shipping"
+  },
+  {
+    "text": "international shipping cost and delivery tracking link",
+    "category": "shipping"
+  },
+  {
+    "text": "shipment split into two boxes missing item",
+    "category": "shipping"
+  },
+  {
+    "text": "pre order hardware package dispatch shipping date",
+    "category": "shipping"
+  },
+  {
+    "text": "feature request suggestion feedback love great product",
+    "category": "feedback"
+  },
+  {
+    "text": "awesome dashboard love the new feature update",
+    "category": "feedback"
+  },
+  {
+    "text": "suggestion to add dark mode and excel export feature",
+    "category": "feedback"
+  },
+  {
+    "text": "great customer support experience thank you team",
+    "category": "feedback"
+  },
+  {
+    "text": "feature request for bulk assign button in ui",
+    "category": "feedback"
+  },
+  {
+    "text": "very happy and satisfied with the product speed",
+    "category": "feedback"
+  },
+  {
+    "text": "feedback on ui design would love larger font",
+    "category": "feedback"
+  },
+  {
+    "text": "impressive offline ai tagging thank you",
+    "category": "feedback"
+  },
+  {
+    "text": "idea to schedule weekly summary email reports",
+    "category": "feedback"
+  },
+  {
+    "text": "wonderful service and reliable uptime all year",
+    "category": "feedback"
+  },
+  {
+    "text": "general inquiry business hours privacy policy pricing",
+    "category": "other"
+  },
+  {
+    "text": "what are your support business hours and phone number",
+    "category": "other"
+  },
+  {
+    "text": "non profit educational discount inquiry for university",
+    "category": "other"
+  },
+  {
+    "text": "gdpr privacy policy terms of service document",
+    "category": "other"
+  },
+  {
+    "text": "partnership affiliate program and reseller inquiry",
+    "category": "other"
+  },
+  {
+    "text": "enterprise sales demo for 500 seats pricing",
+    "category": "other"
+  },
+  {
+    "text": "soc2 security certification vendor questionnaire",
+    "category": "other"
+  },
+  {
+    "text": "press media inquiry and office location details",
+    "category": "other"
+  },
+  {
+    "text": "user manual pdf guide and training webinar",
+    "category": "other"
+  },
+  {
+    "text": "unsubscribe from marketing newsletter general question",
+    "category": "other"
+  },
+  {
+    "text": "500 internal server error crash outage bug",
+    "category": "technical"
+  },
+  {
+    "text": "api timeout 502 bad gateway server error",
+    "category": "technical"
+  },
+  {
+    "text": "app crashes blank white screen javascript error",
+    "category": "technical"
+  },
+  {
+    "text": "database sync error server down outage",
+    "category": "technical"
+  },
+  {
+    "text": "webhook failing with 500 error timeout",
+    "category": "technical"
+  },
+  {
+    "text": "feature request dark mode excel export suggestion",
+    "category": "feedback"
+  },
+  {
+    "text": "love this product awesome support thank you",
+    "category": "feedback"
+  },
+  {
+    "text": "great dashboard ui design very happy",
+    "category": "feedback"
+  },
+  {
+    "text": "suggestion to improve search filter ui",
+    "category": "feedback"
+  },
+  {
+    "text": "impressive speed and helpful support team",
+    "category": "feedback"
+  },
+  {
+    "text": "business hours phone support general inquiry",
+    "category": "other"
+  },
+  {
+    "text": "gdpr privacy policy terms of service",
+    "category": "other"
+  },
+  {
+    "text": "partnership affiliate reseller program inquiry",
+    "category": "other"
+  },
+  {
+    "text": "enterprise sales demo 500 seats pricing",
+    "category": "other"
+  },
+  {
+    "text": "soc2 security certification vendor questionnaire",
+    "category": "other"
+  },
+  {
+    "text": "non profit university educational discount inquiry",
+    "category": "other"
+  },
+  {
+    "text": "press media contact office location london",
+    "category": "other"
+  },
+  {
+    "text": "user manual pdf guide training webinar",
+    "category": "other"
+  },
+  {
+    "text": "general inquiry about company office hours",
+    "category": "other"
+  },
+  {
+    "text": "data retention policy and archive inquiry",
+    "category": "other"
+  },
+  {
+    "text": "on premise hosting for government agency",
+    "category": "other"
+  },
+  {
+    "text": "server outage 500 error api timeout bug",
+    "category": "technical"
+  },
+  {
+    "text": "blank white screen crash console error",
+    "category": "technical"
+  },
+  {
+    "text": "upload attachment fails with network error",
+    "category": "technical"
+  }
+]

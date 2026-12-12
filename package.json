@@ -1,0 +1,38 @@
+{
+  "name": "supportiq",
+  "version": "1.0.0",
+  "description": "SupportIQ - AI-Powered Customer Support Ticket System (100% Offline ML Engine)",
+  "main": "core/server.js",
+  "scripts": {
+    "start": "node core/server.js",
+    "dev": "nodemon core/server.js",
+    "seed": "node core/seed.js",
+    "train": "node ai/train.js"
+  },
+  "keywords": [
+    "supportiq",
+    "tickets",
+    "express",
+    "mongodb",
+    "naive-bayes",
+    "tfidf"
+  ],
+  "author": "SupportIQ Team",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "express-validator": "^7.2.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.6.1",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.5-lts.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
